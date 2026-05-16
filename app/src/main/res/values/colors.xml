@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Artisanal Palette -->
+    <color name="saree_maroon">#800000</color>
+    <color name="saree_gold">#D4AF37</color>
+    <color name="saree_mustard">#E1AD01</color>
+    <color name="saree_earth">#704214</color>
+
+    <color name="primaryColor">@color/saree_maroon</color>
+    <color name="primaryVariant">#5E0000</color>
+    <color name="secondaryColor">@color/saree_gold</color>
+</resources>

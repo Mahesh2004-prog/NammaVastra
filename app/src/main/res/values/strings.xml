@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Namma-Vastra</string>
+
+    <!-- Navigation Titles -->
+    <string name="title_trends">Trend Board</string>
+    <string name="title_gallery">Loom Gallery</string>
+    <string name="title_costing">Price Calculator</string>
+    <string name="title_story">Weaver\'s Story</string>
+    <string name="title_market_trends">Market Trends</string>
+
+    <!-- Trend Board -->
+    <string name="trending_colors_patterns">Trending Colors &amp; Patterns</string>
+    <string name="label_seasonal_palette">Seasonal Palette</string>
+
+    <!-- Loom Gallery -->
+    <string name="loom_fresh_gallery">Loom Gallery</string>
+    <string name="inquire_whatsapp">Inquire via WhatsApp</string>
+    <string name="whatsapp_not_installed">WhatsApp is not installed</string>
+    <string name="saree_inquiry_message">Hello, I am interested in your saree: %1$s</string>
+    <string name="upload_saree">Upload Saree</string>
+    <string name="btn_sell_saree">Sell</string>
+    <string name="label_follow">Follow</string>
+    <string name="label_following">Following</string>
+    <string name="label_location_placeholder">Ilkal, Karnataka</string>
+    <string name="search_hint">Search sarees, weavers...</string>
+
+    <!-- Price Calculator -->
+    <string name="fair_price_calculator">Fair Price Calculator</string>
+    <string name="label_material_price">Silk/Cotton Price (₹)</string>
+    <string name="label_zari_price">Zari/Work Cost (₹)</string>
+    <string name="label_labor_hours">Labor Hours</string>
+    <string name="btn_calculate">Calculate Retail Price</string>
+    <string name="suggested_retail_price">Suggested Retail Price</string>
+    <string name="price_format">₹ %.2f</string>
+    <string name="calculator_footer">* This calculation includes a 35% artisan profit margin and standard labor rates (₹150/hr).</string>
+
+    <!-- Weaver's Story -->
+    <string name="story_title">The Legacy of Ilkal and Molakalmuru</string>
+    <string name="story_content">Ilkal sarees are a traditional form of saree which is a common feminine wear in India. These sarees take their name from the town of Ilkal in the Bagalkot district of Karnataka state. They are woven using cotton wrap on the body and art silk wrap for the border and art silk wrap for the pallu portion of the saree.\n\nMolakalmuru saree is the traditional costume of Karnataka, India. It is a GI tagged saree woven in Molakalmuru, Chitradurga district. These sarees are known for her intricate designs and rich colors, often featuring motifs inspired by nature and temple architecture.\n\nNamma-Vastra aims to bridge the gap between these traditional artisans and the modern global marketplace, ensuring that the craft continues to thrive for generations to come.</string>
+</resources>

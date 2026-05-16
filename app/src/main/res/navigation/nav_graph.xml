@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.nammavasra.fragments.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_trendBoardFragment"
+            app:destination="@id/trendBoardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+        <action
+            android:id="@+id/action_loginFragment_to_signupFragment"
+            app:destination="@id/signupFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/signupFragment"
+        android:name="com.nammavasra.fragments.SignupFragment"
+        android:label="Sign Up"
+        tools:layout="@layout/fragment_signup">
+        <action
+            android:id="@+id/action_signupFragment_to_trendBoardFragment"
+            app:destination="@id/trendBoardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/trendBoardFragment"
+        android:name="com.nammavasra.fragments.TrendBoardFragment"
+        android:label="Trend Board"
+        tools:layout="@layout/fragment_trend_board" />
+
+    <fragment
+        android:id="@+id/loomGalleryFragment"
+        android:name="com.nammavasra.fragments.LoomGalleryFragment"
+        android:label="Loom Gallery"
+        tools:layout="@layout/fragment_loom_gallery" />
+
+    <fragment
+        android:id="@+id/materialCostingFragment"
+        android:name="com.nammavasra.fragments.MaterialCostingFragment"
+        android:label="Material Costing"
+        tools:layout="@layout/fragment_material_costing" />
+
+    <fragment
+        android:id="@+id/weaverStoryFragment"
+        android:name="com.nammavasra.fragments.WeaverStoryFragment"
+        android:label="Weaver's Story"
+        tools:layout="@layout/fragment_weaver_story" />
+</navigation>
